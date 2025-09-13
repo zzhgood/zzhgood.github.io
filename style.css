@@ -1,0 +1,124 @@
+/* 基础样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+/* 头部样式 */
+header {
+    background-color: #b41e1e;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+/* 导航栏样式 */
+nav {
+    background-color: #d62c2c;
+    padding: 15px 0;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* 主要内容样式 */
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+section {
+    background: white;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    color: #b41e1e;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #eee;
+}
+
+/* 海报样式 */
+.poster-container {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.poster-image {
+    max-width: 100%;
+    height: auto;
+    border: 5px solid #d62c2c;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.poster-caption {
+    margin-top: 15px;
+    font-style: italic;
+    color: #666;
+}
+
+/* 事件和英雄样式 */
+.event, .hero {
+    border-left: 3px solid #b41e1e;
+    padding: 10px 15px;
+    margin: 15px 0;
+    background-color: #f5f5f5;
+}
+
+.event h3, .hero h3 {
+    color: #b41e1e;
+    margin-bottom: 5px;
+}
+
+/* 页脚样式 */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 30px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+    
+    header h1 {
+        font-size: 24px;
+    }
+    
+    .poster-image {
+        max-width: 100%;
+    }
+}
